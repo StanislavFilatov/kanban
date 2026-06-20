@@ -1,0 +1,28 @@
+{
+    "Вячеслав": {
+        "username": "Вячеслав",
+        "password": "123123",
+        "friends": [
+            "Тест"
+        ],
+        "bio": "CEO",
+        "avatarColor": "#3b82f6",
+        "avatarSticker": "🐱",
+        "avatarEmoji": "👩‍🔧",
+        "accentColor": "#10b981",
+        "theme": "blue"
+    },
+    "Тест": {
+        "username": "Тест",
+        "password": "123123",
+        "friends": [
+            "Вячеслав"
+        ],
+        "bio": "Разработчик",
+        "avatarColor": "#ec489a",
+        "avatarSticker": "🍕",
+        "avatarEmoji": "⭐",
+        "accentColor": "#ec489a",
+        "theme": "blue"
+    }
+}
